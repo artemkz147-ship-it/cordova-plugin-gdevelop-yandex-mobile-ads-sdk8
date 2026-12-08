@@ -3,16 +3,16 @@
   "category": "Реклама",
   "dimension": "",
   "extensionNamespace": "",
-  "fullName": "Yandex Mobile Ads — актуальная реклама SDK 8.2",
+  "fullName": "Yandex Mobile Ads — актуальная реклама SDK 8.7.1",
   "gdevelopVersion": "",
   "helpPath": "https://github.com/artemkz147-ship-it/cordova-plugin-gdevelop-yandex-mobile-ads-sdk8",
   "iconUrl": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48IURPQ1RZUEUgc3ZnIFBVQkxJQyAiLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4iICJodHRwOi8vd3d3LnczLm9yZy9HcmFwaGljcy9TVkcvMS4xL0RURC9zdmcxMS5kdGQiPjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgdmVyc2lvbj0iMS4xIiBpZD0ibWRpLWFscGhhLXktY2lyY2xlIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTksN0wxMSwxM1YxN0gxM1YxM0wxNSw3SDEzTDEyLDEwTDExLDdIOU0xMiwyQTEwLDEwIDAgMCwxIDIyLDEyQTEwLDEwIDAgMCwxIDEyLDIyQTEwLDEwIDAgMCwxIDIsMTJBMTAsMTAgMCAwLDEgMTIsMloiIC8+PC9zdmc+",
   "name": "YandexMobileAds",
   "previewIconUrl": "https://asset-resources.gdevelop.io/public-resources/Icons/d767f43666b22704833086df6ea37c1737e7c53064168c6c8417d1d1dff6e674_alpha-y-circle.svg",
   "shortDescription": "Баннеры, межстраничная реклама, реклама с наградой и реклама при запуске приложения.",
-  "version": "2.5.9",
+  "version": "2.6.0",
   "description": [
-    "Расширение подключает Яндекс Mobile Ads SDK 8.2.0 к Android-играм, экспортируемым из GDevelop.",
+    "Расширение подключает Яндекс Mobile Ads SDK 8.7.1 к Android-играм, экспортируемым из GDevelop.",
     "Поддерживает адаптивный баннер, межстраничную рекламу, рекламу с наградой и рекламу при открытии приложения.",
     "Все действия показа автоматически ждут окончания инициализации SDK, поэтому их можно поставить в одно событие «При запуске сцены».",
     "В предпросмотре браузера нативная реклама не показывается — проверяйте установленный Android APK.",
@@ -33,7 +33,8 @@
     "Заглушка баннера масштабируется пропорционально как закреплённый интерфейс: текст, отступы, обводка и тень сохраняют одинаковый относительный размер и положение при изменении области.",
     "Исправлена заглушка перезагрузки баннера: без ReferenceError, измерение выполняется после вставки в DOM, текст всегда расположен по центру и пропорционально масштабируется внутри фиксированной центральной области без переноса и выхода за края.",
     "Высота баннера теперь автоматически синхронизируется с фактическим размером, рассчитанным Yandex SDK: 100 используется только как временный fallback до первого bannerLoaded.",
-    "Добавлено отдельное действие для ручной установки ширины и высоты заглушки до появления баннера. Эти размеры используются только как fallback и автоматически заменяются фактическим размером Yandex SDK после загрузки рекламы."
+    "Добавлено отдельное действие для ручной установки ширины и высоты заглушки до появления баннера. Эти размеры используются только как fallback и автоматически заменяются фактическим размером Yandex SDK после загрузки рекламы.",
+    "Обновлён нативный SDK до 8.7.1 (01.12.2026), добавлено автоматическое подключение официального Maven-репозитория Яндекса. Имена действий, параметры и события сохранены."
   ],
   "tags": [
     "яндекс",
@@ -48,7 +49,7 @@
   "dependencies": [
     {
       "exportName": "cordova-plugin-gdevelop-yandex-mobile-ads-sdk8",
-      "name": "GDevelop Yandex Mobile Ads SDK 8.2",
+      "name": "GDevelop Yandex Mobile Ads SDK 8.7.1",
       "type": "cordova",
       "version": "https://github.com/artemkz147-ship-it/cordova-plugin-gdevelop-yandex-mobile-ads-sdk8.git#main"
     }

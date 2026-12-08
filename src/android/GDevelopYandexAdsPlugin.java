@@ -46,7 +46,7 @@ public final class GDevelopYandexAdsPlugin extends CordovaPlugin {
     private static final String TAG = "GDevelopYandexAds";
     private static final String EVENT_PREFIX = "gdevelop:yandex:";
     private static final String LEGACY_EVENT_PREFIX = "survival:yandex:";
-    private static final String SDK_VERSION = "8.2.0";
+    private static final String SDK_VERSION = "8.7.1";
 
     private Activity activity;
     private CordovaWebView appWebView;
